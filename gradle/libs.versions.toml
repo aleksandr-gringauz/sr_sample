@@ -1,0 +1,30 @@
+[versions]
+agp = "9.2.0"
+coreKtx = "1.18.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+appcompat = "1.7.1"
+material = "1.10.0"
+activityKtx = "1.13.0"
+constraintlayout = "2.2.1"
+datadog = "3.5.0"
+datadogGradlePlugin = "1.21.0"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "activityKtx" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+datadog-android-rum = { group = "com.datadoghq", name = "dd-sdk-android-rum", version.ref = "datadog" }
+datadog-android-session-replay = { group = "com.datadoghq", name = "dd-sdk-android-session-replay", version.ref = "datadog" }
+datadog-android-session-replay-material = { group = "com.datadoghq", name = "dd-sdk-android-session-replay-material", version.ref = "datadog" }
+datadog-android-logs = { group = "com.datadoghq", name = "dd-sdk-android-logs", version.ref = "datadog" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+datadog-android = { id = "com.datadoghq.dd-sdk-android-gradle-plugin", version.ref = "datadogGradlePlugin" }

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="8dp"
+            android:text="@string/repro_title"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="16dp"
+            android:text="@string/repro_description"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:paddingBottom="4dp"
+            android:text="@string/section_global"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonGlobalTap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/button_global_tap" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:paddingBottom="4dp"
+            android:text="@string/section_view_override_show"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonOverrideShow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/button_override_show" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:paddingBottom="4dp"
+            android:text="@string/section_view_override_hide"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/buttonOverrideHide"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/button_override_hide" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:paddingBottom="4dp"
+            android:text="@string/section_scroll"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/editTextSample"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints="username"
+            android:hint="@string/edittext_hint"
+            android:inputType="text" />
+
+        <TextView
+            android:id="@+id/tapCounter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:text="@string/tap_counter_initial"
+            android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>

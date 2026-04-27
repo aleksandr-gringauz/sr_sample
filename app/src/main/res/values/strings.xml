@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">sr_sample</string>
+    <string name="repro_title">Issue #3400 reproducer</string>
+    <string name="repro_description">Session Replay is configured with TouchPrivacy.HIDE globally. Tap each button and observe the resulting session replay in Datadog: per-view overrides should change behavior.</string>
+    <string name="section_global">Global config: TouchPrivacy.HIDE</string>
+    <string name="button_global_tap">Tap (no view override)</string>
+    <string name="section_view_override_show">View override: TouchPrivacy.SHOW</string>
+    <string name="button_override_show">Tap (override = SHOW)</string>
+    <string name="section_view_override_hide">View override: TouchPrivacy.HIDE</string>
+    <string name="button_override_hide">Tap (override = HIDE, redundant)</string>
+    <string name="section_scroll">EditText &amp; gestures</string>
+    <string name="edittext_hint">Type something here</string>
+    <string name="tap_counter_initial">Taps: 0</string>
+    <string name="tap_counter_format">Taps: %1$d</string>
+</resources>
