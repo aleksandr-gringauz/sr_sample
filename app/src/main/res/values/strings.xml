@@ -7,7 +7,7 @@
     <string name="section_view_override_show">View override: TouchPrivacy.SHOW</string>
     <string name="button_override_show">Tap (override = SHOW)</string>
     <string name="section_view_override_hide">View override: TouchPrivacy.HIDE</string>
-    <string name="button_override_hide">Tap (override = HIDE, redundant)</string>
+    <string name="button_override_hide">Tap (override = HIDE)</string>
     <string name="section_scroll">EditText &amp; gestures</string>
     <string name="edittext_hint">Type something here</string>
     <string name="tap_counter_initial">Taps: 0</string>

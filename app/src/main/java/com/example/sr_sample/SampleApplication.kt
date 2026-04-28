@@ -61,7 +61,7 @@ class SampleApplication : Application() {
         // Touch interactions configured as HIDE should not appear in replay.
         val sessionReplayConfiguration = SessionReplayConfiguration.Builder(100f)
             .addExtensionSupport(MaterialExtensionSupport())
-            .setTouchPrivacy(TouchPrivacy.HIDE)
+            .setTouchPrivacy(TouchPrivacy.SHOW)
             .setTextAndInputPrivacy(TextAndInputPrivacy.MASK_SENSITIVE_INPUTS)
             .setImagePrivacy(ImagePrivacy.MASK_NONE)
             .build()
